@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Somewhere After Midnight: a quiet night drive in your browser</title>
+<meta name="description" content="It is a little past two and the city is asleep. A free night driving game that runs in your browser, by Ahnaf Alvi. No destination, no timer.">
+<meta name="theme-color" content="#070b10">
+<link rel="canonical" href="https://walkerashes.github.io/Somewhere-After-Midnight-Public/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Somewhere After Midnight">
+<meta property="og:description" content="A quiet night drive through a sleeping city, in your browser.">
+<meta property="og:url" content="https://walkerashes.github.io/Somewhere-After-Midnight-Public/">
+<meta property="og:image" content="https://walkerashes.github.io/Somewhere-After-Midnight-Public/media/thumbnail.jpg">
+<meta property="og:image:width" content="1920"><meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="A silver sedan on a wet expressway at night, city towers ahead. Somewhere After Midnight.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="media/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <picture class="view">
+    <source media="(max-aspect-ratio: 1/1)" srcset="media/hero-tall.webp" width="760" height="1080">
+    <img src="media/hero.webp" width="1920" height="1080" alt="A silver sedan on a wet expressway at night, street lamps on the left and city towers ahead" fetchpriority="high">
+  </picture>
+  <div class="words">
+    <h1>Somewhere <span>After Midnight</span></h1>
+    <p class="tag">It is a little past two. The city is asleep, the tank is full, and there is nowhere you need to be.</p>
+    <p class="phone"><strong>This game needs a computer with a keyboard.</strong> Watch the film here, then open this page on a desktop or laptop.</p>
+    <p class="go">
+      <a class="play" href="play/">Start driving</a>
+      <a class="watch" href="#film">Watch the film</a>
+    </p>
+    <p class="need">Free, in your browser. Played with a keyboard on a desktop or laptop.</p>
+  </div>
+</header>
+
+<main>
+  <section class="story">
+    <p class="lead">No destination, no timer, no score. Just a car, the radio and the road.</p>
+    <div>
+      <p>Drive an old sedan through a sleeping city and out into the hills around it. Cross the harbor, take the expressway loop through the tunnel, follow the parkway in the dark, or stay downtown and wait at the red lights.</p>
+      <p>Choose a dry night, a rainy one or a winter one, and change your mind on the way. Watch from behind the car or from the driver’s seat. Other people are out late too. They wait at the lights and merge around you.</p>
+    </div>
+  </section>
+
+  <section class="film" id="film" aria-label="Film">
+    <video controls playsinline preload="none" poster="media/poster.jpg" width="1920" height="1080">
+      <source src="media/film.mp4" type="video/mp4">
+      <a href="media/film.mp4">Download the film (MP4, 20 MB)</a>
+    </video>
+    <p>24 seconds, with sound. Every picture was rendered by the game. The drive and the cameras were scripted.</p>
+  </section>
+
+  <section class="places" aria-label="Pictures from the game">
+    <figure><img src="media/harbor.webp" width="1600" height="900" loading="lazy" alt="The car on a wet street between brick buildings with lit shop signs, a van passing the other way"><figcaption>Breakwater Street, North Harbor</figcaption></figure>
+    <figure><img src="media/seat.webp" width="1600" height="900" loading="lazy" alt="The view from the driver’s seat: gloved hands on the wheel, wipers crossing the glass, a street of shops in the rain"><figcaption>From the driver’s seat</figcaption></figure>
+    <figure><img src="media/tunnel.webp" width="1600" height="900" loading="lazy" alt="The car in a long tiled tunnel lit by two rows of lamps"><figcaption>Kestrel Hill Tunnel</figcaption></figure>
+    <figure><img src="media/heights.webp" width="1600" height="900" loading="lazy" alt="Snow on the roofs and lawns of a street of wooden houses"><figcaption>Nocturne Heights in winter</figcaption></figure>
+    <figure><img src="media/junction.webp" width="1600" height="900" loading="lazy" alt="A dry country road at night leading to a gas station"><figcaption>Halcyon Junction</figcaption></figure>
+    <figure><img src="media/map.webp" width="1600" height="900" loading="lazy" alt="The map of the whole region: two loops of expressway and parkway around the city, a river down the middle, small towns in the hills"><figcaption>The whole region, as the M key shows it. About 60 km of road</figcaption></figure>
+  </section>
+
+  <section class="kit">
+    <div>
+      <h2>Before you set out</h2>
+      <ul>
+        <li>A desktop or laptop with a keyboard. Phones and tablets cannot play it.</li>
+        <li>An up-to-date Chrome or Edge with WebGL 2. It was tested in Chrome on Windows. Firefox and Safari are untested.</li>
+        <li>Medium picture quality ran at about 60 frames per second on a laptop with integrated Radeon 780M graphics. Choose Low on an older computer.</li>
+        <li>About 40 MB to download the first time. Headphones are worth it.</li>
+      </ul>
+      <p>Everything runs in your browser. The game has no accounts and sends nothing anywhere. Your settings stay on your computer.</p>
+    </div>
+    <div>
+      <h2>Controls</h2>
+      <dl>
+        <div><dt><kbd>W</kbd></dt><dd>Accelerate</dd></div>
+        <div><dt><kbd>S</kbd></dt><dd>Brake. Press again when stopped to back up</dd></div>
+        <div><dt><kbd>A</kbd><kbd>D</kbd></dt><dd>Steer. Tap to nudge, hold to turn</dd></div>
+        <div><dt><kbd>C</kbd></dt><dd>Behind the car, or the driver’s seat</dd></div>
+        <div><dt><kbd>M</kbd></dt><dd>Whole map</dd></div>
+        <div><dt><kbd>F</kbd></dt><dd>Hold this speed</dd></div>
+        <div><dt><kbd>P</kbd><kbd>N</kbd></dt><dd>Radio, next station</dd></div>
+        <div><dt><kbd>R</kbd></dt><dd>Back to the nearest lane</dd></div>
+        <div><dt><kbd>Esc</kbd></dt><dd>Pause, weather, sound, steering, picture</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="last">
+    <p>An independent learning project, finished in December 2026. It is not perfect, and it will not be developed further.</p>
+    <a class="play" href="play/">Start driving</a>
+  </section>
+</main>
+
+<footer>
+  <p><strong>A game by Ahnaf Alvi.</strong><br>Made with the help of Claude, my programming assistant. Car models by Daniel Zhabotinsky (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, modified).</p>
+  <nav aria-label="About the project">
+    <a href="https://github.com/WalkerAshes/Somewhere-After-Midnight-Public">Project on GitHub</a>
+    <a href="https://github.com/WalkerAshes/Somewhere-After-Midnight-Public/blob/main/CREDITS.md">Credits and licensing</a>
+    <a href="play/licences.txt">Licence texts</a>
+  </nav>
+</footer>
+<script>
+// The film starts only when somebody asks for it.
+document.querySelector(".watch").addEventListener("click", () => {
+  document.querySelector("video").play().catch(() => {});
+});
+</script>
+</body>
+</html>
